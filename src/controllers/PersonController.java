@@ -5,7 +5,7 @@ import models.Person;
 public class PersonController {
 
     // Metodo que ordena personas por su edad
-    // usando inserción
+    // usando inserción sort 
     public void sortPeopleByAge(Person[] personas){
         for (int i = 1; i <  personas.length; i++){
             Person aux = personas[i];
